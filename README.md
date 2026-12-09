@@ -8,7 +8,7 @@ Lately that means real projects for real clients: interactive maps, Telegram ass
 
 | | |
 |---|---|
-| 🏠 **homelab** · *coming soon* | Old hardware, top-tier security: a gaming PC turned Proxmox server and a decade-old laptop running backups and monitoring. Isolated VMs, private-by-default networking, encrypted backups, alerts when a machine goes silent — written as a step-by-step guide anyone can follow |
+| 🏠 [**homelab**](https://github.com/Ekzzzzzz/homelab) · *in progress* | Old hardware, top-tier security: a 2010 laptop with no battery and an idle gaming PC turned into a secure home server. A step-by-step guide in Spanish and English where every step says how to check it and how to undo it, with read-only-by-default scripts tested on every push |
 | 🔐 [**serpantinum-greeter**](https://github.com/Ekzzzzzz/serpantinum-greeter) | A login screen for Wayland (greetd + Quickshell), installed with a safety net: the password path is tested before the old login is switched off |
 | 🎧 [**serpantinum-bt-agent**](https://github.com/Ekzzzzzz/serpantinum-bt-agent) | A Bluetooth pairing agent that asks through desktop notifications instead of failing silently |
 
